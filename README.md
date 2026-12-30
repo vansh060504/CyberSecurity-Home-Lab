@@ -173,6 +173,23 @@ All activities were performed exclusively within the isolated laboratory environ
 
 ---
 
+## DVWA (Docker)
+
+Damn Vulnerable Web Application (DVWA) is an intentionally vulnerable web application, run here in a Docker container alongside the virtual machines.
+
+Within this lab it was used to practice:
+
+- SQL injection
+- Command injection
+- Local and remote file inclusion (LFI/RFI)
+- File upload vulnerabilities
+- Cross-site request forgery (CSRF)
+- Brute-force attacks
+
+Tools used: Burp Suite, OWASP ZAP and Hydra.
+
+---
+
 # Network Configuration
 
 All virtual machines are connected through VMware Workstation 17 Player using an isolated virtual network.
