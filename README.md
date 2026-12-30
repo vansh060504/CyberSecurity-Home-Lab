@@ -47,6 +47,12 @@ This repository documents the lab architecture, technologies used, practical exe
 
 ---
 
+# Demonstration
+
+**[Exploiting vsftpd 2.3.4 on Metasploitable 2](demonstrations/README.md)**: a short video and write-up covering Nmap scanning, service enumeration, exploitation with Metasploit and basic post-exploitation.
+
+---
+
 # Key Features
 
 - VMware-based virtual cybersecurity lab
